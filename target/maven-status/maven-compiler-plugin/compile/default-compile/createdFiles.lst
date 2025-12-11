@@ -1,0 +1,15 @@
+com\notesapp\config\WebConfig.class
+com\notesapp\controller\NoteController.class
+com\notesapp\dto\AuthRequest.class
+com\notesapp\NotesAppApplication.class
+com\notesapp\dto\NoteRequest.class
+com\notesapp\dto\AuthResponse.class
+com\notesapp\entity\Note.class
+com\notesapp\service\AuthService.class
+com\notesapp\dto\NoteResponse.class
+com\notesapp\repository\NoteRepository.class
+com\notesapp\controller\AuthController.class
+com\notesapp\NotesAppApplication$CorsConfig.class
+com\notesapp\entity\User.class
+com\notesapp\repository\UserRepository.class
+com\notesapp\service\NoteService.class

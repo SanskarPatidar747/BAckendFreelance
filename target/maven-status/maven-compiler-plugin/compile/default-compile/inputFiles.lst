@@ -1,0 +1,14 @@
+C:\Project\notes-app-backend\src\main\java\com\notesapp\entity\User.java
+C:\Project\notes-app-backend\src\main\java\com\notesapp\dto\NoteRequest.java
+C:\Project\notes-app-backend\src\main\java\com\notesapp\service\AuthService.java
+C:\Project\notes-app-backend\src\main\java\com\notesapp\repository\UserRepository.java
+C:\Project\notes-app-backend\src\main\java\com\notesapp\dto\AuthResponse.java
+C:\Project\notes-app-backend\src\main\java\com\notesapp\entity\Note.java
+C:\Project\notes-app-backend\src\main\java\com\notesapp\controller\AuthController.java
+C:\Project\notes-app-backend\src\main\java\com\notesapp\controller\NoteController.java
+C:\Project\notes-app-backend\src\main\java\com\notesapp\dto\NoteResponse.java
+C:\Project\notes-app-backend\src\main\java\com\notesapp\dto\AuthRequest.java
+C:\Project\notes-app-backend\src\main\java\com\notesapp\service\NoteService.java
+C:\Project\notes-app-backend\src\main\java\com\notesapp\config\WebConfig.java
+C:\Project\notes-app-backend\src\main\java\com\notesapp\repository\NoteRepository.java
+C:\Project\notes-app-backend\src\main\java\com\notesapp\NotesAppApplication.java
